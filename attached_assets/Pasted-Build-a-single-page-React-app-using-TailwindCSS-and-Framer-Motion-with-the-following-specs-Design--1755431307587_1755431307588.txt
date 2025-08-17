@@ -1,0 +1,134 @@
+Build a single-page React app using TailwindCSS and Framer Motion with the following specs:
+
+Design & Style:
+- Mobile-first, fully responsive with clean professional style
+- Color palette: white background (#FFFFFF), soft gray (#F5F5F5), deep blue accent (#1E40AF)
+- Typography: modern sans-serif, professional tone, excellent readability
+- Containers with rounded corners and subtle shadows
+- Buttons: background #1E40AF with white text, fully visible at all times, hover effect brightens the blue slightly
+- Content centered vertically and horizontally with generous padding
+- Micro animations on step transitions using fade and slide from Framer Motion
+- Progress bar showing "Step X/4" at top
+
+Flow & Content:
+
+Step 1: Business Overview & Services
+- Heading: "Your consulting business deserves a system that works as smart as you do. Let's build something that turns your expertise into consistent leads."
+- Display the following consultant challenges as bullet points with subtle red warning icons:
+  • Inconsistent lead flow between projects
+  • Spending too much time on unqualified prospects
+  • Difficulty showcasing your expertise online
+  • Manual quote processes eating into billable hours
+  • Competing on price instead of value
+- Subheading: "Sound familiar? We can fix this."
+- Button text: "Show Me How"
+- Button style: deep blue (#1E40AF) background, white text, fully visible
+
+---
+
+Step 2: Your Consulting Focus & Expertise
+- Text: "What's your primary consulting expertise?"
+- Radio button options (single selection):
+  • Business Strategy & Planning
+  • Operations & Process Improvement
+  • HR & Organizational Development
+  • Financial Planning & Analysis
+  • Digital Transformation
+  • Marketing & Sales Strategy
+  • Other specialized consulting
+- Text: "What's your typical project value range?"
+- Radio button options:
+  • R10,000 - R50,000
+  • R50,000 - R100,000
+  • R100,000 - R250,000
+  • R250,000+
+- Button text: "Continue Assessment"
+- Button enabled only when both questions answered
+
+---
+
+Step 3: Current Lead Generation & Pain Points
+- Text: "How do you currently get new clients?"
+- Checkbox options (multiple selection allowed):
+  • Referrals from existing clients
+  • Cold outreach (LinkedIn, email, calls)
+  • Professional networking events
+  • Website inquiries
+  • Social media presence
+  • I struggle to get consistent leads
+- Text: "What's your biggest challenge in getting quality leads?"
+- Radio button options:
+  • Not enough people know about my services
+  • Hard to demonstrate credibility to new prospects
+  • Time-consuming follow-up process
+  • Competing with cheaper consultants
+  • Inconsistent pipeline between projects
+- Checkbox: "I want a system that pre-qualifies prospects and generates instant quotes"
+- Button text: "Get My Custom Solution"
+- Button enabled only when challenge question answered
+
+---
+
+Step 4: Your Custom Consulting System Quote
+- Scroll to top automatically on load
+- Title: "Your Professional Lead Generation System"
+- Subtitle: "Designed specifically for [selected consulting focus] consultants"
+- Quotation number: "Quote ID: CONS" + random 4-digit number
+- System description based on their inputs:
+  "Based on your focus on [selected expertise] and typical project values of [selected range], we'll build you a professional system that:"
+- Feature list with check marks:
+  • Professional consultation request forms that pre-qualify prospects
+  • Automated quote generation based on project scope and complexity  
+  • Client testimonial showcase to build immediate credibility
+  • Service package presentation that positions you as the expert choice
+  • Follow-up automation to nurture leads who aren't ready yet
+  • Analytics dashboard to track your best-performing lead sources
+
+- Pricing breakdown aligned right:
+  • Professional Website Design & Branding — R4,000
+  • Custom Quote Generation System — R6,000
+  • Client Onboarding Portal — R3,500
+  • Content Strategy & Copywriting — R2,500
+  • Setup & First Month Hosting — R2,000
+- Total: **R18,000 (VAT included)**
+- Upfront deposit: **R9,000**
+
+- Justification text:
+  "This system positions you as the premium choice in your field. Stop competing on price and start showcasing the value that commands your proper rates. Designed to attract clients who appreciate expertise and are ready to invest in results."
+
+- Payment section in card:
+  Octothorp Digital Services
+  FNB — 62367117473
+  LEOGEM BUSINESS PARK
+  44 Richards Drive
+  Halfway House, Midrand
+  Tel: +27 11 946 4874
+  Reg. No.: 2015/020434/07
+  VAT no: 4660176068
+  Please use your quotation number as EFT reference.
+
+- Contact section:
+  "Ready to transform your consulting business?"
+  Phone: "+27 81 548 4583"
+  WhatsApp: "Message us directly"
+  Email: "karlmhlanga@icloud.com"
+
+- Footer note:
+  "Secure your premium lead generation system with a 50% deposit today. Let's build something that works as professionally as you do."
+- Button text: "Secure My System" (same styling)
+
+---
+
+Technical Requirements:
+- React functional components and hooks
+- TailwindCSS only, no external CSS files
+- Framer Motion for smooth step transitions
+- Progress indicator: "Step X / 4" in top center
+- Form validation ensures all required fields completed before proceeding
+- Quotation number generation and storage
+- Clean, professional, consultant-focused experience
+- No Replit branding visible when deployed
+
+---
+
+Tone: Professional but approachable, focused on value and expertise rather than cheap solutions. Speaks to consultants who know their worth but struggle with consistent lead generation.
